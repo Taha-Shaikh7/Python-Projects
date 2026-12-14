@@ -1,200 +1,135 @@
+# 🐍 Python Projects
 
+![Python Projects Banner](https://capsule-render.vercel.app/api?type=waving&color=0:6A11CB,50:8E44AD,100:FF8C42&height=220&section=header&text=PYTHON%20PROJECTS&fontSize=48&fontColor=ffffff&fontAlignY=38&desc=BUILD%20%E2%80%A2%20LEARN%20%E2%80%A2%20CREATE&descAlignY=58&descSize=17)
 
-\<div align="center">
+![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=20&pause=1000&color=A855F7&center=true&vCenter=true&width=600&lines=Learning+Python+Through+Projects;Building+Real+World+Applications;Improving+Logic+And+Problem+Solving)
 
-# 🐍 PYTHON PROJECTS
-
-\<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:6A11CB,50:8E44AD,100\:FF8C42&height=220&section=header&text=PYTHON%20PROJECTS&fontSize=48&fontColor=ffffff&fontAlignY=38&desc=BUILD%20%E2%80%A2%20LEARN%20%E2%80%A2%20CREATE&descAlignY=58&descSize=17](https://capsule-render.vercel.app/api?type=waving\&color=0:6A11CB,50:8E44AD,100\:FF8C42\&height=220\&section=header\&text=PYTHON%20PROJECTS\&fontSize=48\&fontColor=ffffff\&fontAlignY=38\&desc=BUILD%20%E2%80%A2%20LEARN%20%E2%80%A2%20CREATE\&descAlignY=58\&descSize=17)" width="100%"/>
-
-\<img src="[https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=21&pause=1000&color=A855F7&center=true&vCenter=true&width=650&lines=Turning+Ideas+Into+Python+Projects;Learning+Python+Through+Practical+Coding;Building+Logic+%26+Problem+Solving+Skills;From+Beginner+Projects+To+Real+Applications](https://readme-typing-svg.herokuapp.com?font=Fira+Code\&weight=600\&size=21\&pause=1000\&color=A855F7\&center=true\&vCenter=true\&width=650\&lines=Turning+Ideas+Into+Python+Projects;Learning+Python+Through+Practical+Coding;Building+Logic+%26+Problem+Solving+Skills;From+Beginner+Projects+To+Real+Applications)" alt="Typing SVG" />
-
-\<br/>
-
-**A collection of Python projects built to strengthen programming fundamentals, logical thinking, and real-world problem-solving skills.**
-
-\<br/>
-
-
-
-\
-
-
-\</div>
+<p align="center">
+  <img src="https://img.shields.io/badge/Python-3.x-blue?style=for-the-badge&logo=python&logoColor=white">
+  <img src="https://img.shields.io/badge/Projects-7%2B-purple?style=for-the-badge">
+  <img src="https://img.shields.io/badge/Level-Beginner%20to%20Intermediate-orange?style=for-the-badge">
+  <img src="https://img.shields.io/badge/Status-Active-success?style=for-the-badge">
+</p>
 
 ---
 
-## 📌 TABLE OF CONTENTS
+## 🌟 About This Repository
 
-- [🌟 About This Repository](#-about-this-repository)
-- [📂 Projects Collection](#-projects-collection)
-- [🚀 Featured Project](#-featured-project)
-- [🛠️ Technologies Used](#️-technologies-used)
-- [⚙️ Getting Started](#️-getting-started)
-- [🎯 Learning Objectives](#-learning-objectives)
-- [🔮 Future Improvements](#-future-improvements)
-- [👨‍💻 Developer](#-developer)
+Welcome to my **Python Projects Repository!**
 
----
+This repository contains practical Python projects developed during my programming journey. These projects help me improve my programming fundamentals, logical thinking, and problem-solving skills.
 
-## 🌟 ABOUT THIS REPOSITORY
+From simple interactive games to complete management systems, every project represents a step forward in my Python learning journey.
 
-Welcome to my **Python Projects Repository!** 🐍
-
-This repository contains a collection of practical Python projects developed during my programming journey.
-
-Each project focuses on applying Python concepts through hands-on implementation, starting with simple command-line games and progressing toward more functional management systems.
-
-**My goal is to learn by building, improve my coding skills, and turn programming concepts into practical applications.**
-
----
-
-## 📂 PROJECTS COLLECTION
+## 📂 Projects Collection
 
 ### 🎮 01. Python Games
 
-Small interactive games designed to improve programming logic and understand Python fundamentals.
-
-| Project                | Description                                   | Concepts                  |
-| ---------------------- | --------------------------------------------- | ------------------------- |
-| 🎲 Coin Toss Game      | Simulates Heads or Tails randomly.            | Random Module, Conditions |
-| 🔢 Number Guess Game   | Guess a randomly generated number with hints. | Loops, Conditions         |
-| 🔐 Password Guess Game | Guess the correct password.                   | Loops, Input Handling     |
-| ✂️ Rock Paper Scissors | Play against the computer.                    | Random Module, If-Else    |
+| Project | Description | Concepts |
+|---|---|---|
+| 🎲 Coin Toss Game | Simulates Heads or Tails. | Random Module, Conditions |
+| 🔢 Number Guess Game | Guess a randomly generated number. | Loops, Conditions |
+| 🔐 Password Guess Game | Guess the correct password. | Loops, Input Handling |
+| ✂️ Rock Paper Scissors | Play against the computer. | Random, If-Else |
 
 ### 🎓 02. Student Management System
 
-A simple system for managing student records through Python.
+A Python application for managing student records.
 
 **Features:**
-
-- ➕ Add new students
-- 🔍 Search student records
-- ✏️ Update student information
-- 🗑️ Delete student records
-- 📋 Display all students
+- Add students
+- Search students
+- Update student records
+- Delete student records
+- Display all students
 
 ### 📚 03. Library Management System
 
-A basic library application for managing book records.
+A simple application for managing library books.
 
 **Features:**
-
-- ➕ Add new books
-- 🔍 Search books
-- 🗑️ Delete books
-- 📖 Display available books
+- Add books
+- Search books
+- Delete books
+- Display available books
 
 ---
 
-## 🚀 FEATURED PROJECT
+## 🚀 Featured Project
 
 ### 🏦 Bank Management System
 
-A command-line banking application built with Python that handles customer accounts, financial transactions, and transaction records using CSV file storage.
-
-\<details>
-\<summary>\<b>💳 Explore All Features\</b>\</summary>
-
-\<br/>
+A command-line banking application developed using Python. It manages customer accounts, financial transactions, and transaction history with CSV file storage.
 
 **👤 Account Management**
-
 - Create new customer accounts.
 - Automatically generate unique account numbers.
-- Support Savings and Current account types.
-- Store customer information in CSV files.
+- Support Savings and Current accounts.
+- Store customer information.
 
-**💰 Deposit Money**
-
+**💰 Deposit & Withdrawal**
 - Deposit money into active accounts.
-- Update account balances instantly.
-- Save transaction records.
+- Withdraw money from accounts.
+- Automatically update account balances.
+- Prevent withdrawals with insufficient funds.
 
-**💸 Withdraw Money**
+**🔄 Money Transfer**
+- Transfer money between active accounts.
+- Update both account balances.
+- Maintain transaction records for both accounts.
 
-- Withdraw money from an account.
-- Prevent withdrawals when funds are insufficient.
-- Record every withdrawal.
-
-**🔄 Transfer Money**
-
-- Transfer funds between two active accounts.
-- Update both sender and receiver balances.
-- Generate transaction records for both accounts.
-
-**📊 Account Balance**
-Display complete account information:
-
-- Account Number
-- Customer Name
-- Account Type
-- Available Balance
+**📊 Account Information**
+- View account number.
+- View customer name.
+- View account type.
+- Check available balance.
 
 **📜 Transaction History**
+- Unique transaction ID.
+- Date and time.
+- Transaction type.
+- Transaction amount.
+- Balance after transaction.
+- Transaction details.
 
-View complete transaction history, including:
+**👥 Account Management**
+- List all active accounts.
+- Close accounts with zero balance.
+- Maintain account status.
 
-- Transaction ID
-- Date & Time
-- Transaction Type
-- Transaction Amount
-- Balance After Transaction
-- Transaction Details
-
-**👥 Active Accounts**
-
-- Display all active customer accounts.
-- Show account number, name, account type, balance, and creation date.
-
-**❌ Close Account**
-
-- Close an account only when its balance is zero.
-- Change account status from Active to Closed.
-- Record account closure in transaction history.
-
-**⚙️ Additional Functionalities**
-
-- Automatic account number generation starting from 1001.
+**⚙️ Advanced Features**
+- Automatic account numbers starting from 1001.
 - Unique transaction IDs using UUID.
 - Date and time logging.
 - Input validation and error handling.
-- Automatic creation of the `bank_data` folder.
-- Persistent data storage using CSV files.
-
-\</details>
+- Automatic data folder creation.
+- Persistent CSV file storage.
 
 ### 💾 Data Storage
 
-The system automatically creates a data folder and maintains two CSV files.
+The system automatically creates a `bank_data` folder.
 
-| File               | Purpose                              |
-| ------------------ | ------------------------------------ |
-| `accounts.csv`     | Stores customer account information. |
-| `transactions.csv` | Stores complete transaction records. |
+| File | Description |
+|---|---|
+| `accounts.csv` | Stores customer account information. |
+| `transactions.csv` | Stores transaction records. |
 
 **Key Highlights:**
-
 - No database installation required.
-- Data remains available after restarting the program.
+- Data remains saved after restarting the program.
 - Prevents negative or zero transaction amounts.
-- Prevents overdrawing and transfers to the same account.
+- Prevents overdrawing.
+- Prevents transfers to the same account.
 
 ---
 
-## 🛠️ TECHNOLOGIES USED
+## 🛠️ Technologies & Concepts
 
-\<div align="center">
+<p>
+  <img src="https://skillicons.dev/icons?i=python,vscode,github,git" />
+</p>
 
-
-
-
-
-\
-
-
-\</div>
-
-### 📚 Python Concepts Practiced
+**Python Concepts Practiced:**
 
 - Variables and Data Types
 - Conditional Statements
@@ -203,89 +138,75 @@ The system automatically creates a data folder and maintains two CSV files.
 - Lists and Dictionaries
 - Random Module
 - File Handling
-- CSV File Operations
+- CSV Operations
 - Exception Handling
-- UUID and DateTime Modules
-- Problem Solving and Logical Thinking
+- UUID and DateTime
+- Problem Solving
 
 ---
 
-## ⚙️ GETTING STARTED
+## ⚙️ Getting Started
 
-Follow these steps to run the projects on your local machine.
-
-**1. Clone the Repository**
+**1. Clone the repository**
 
 ```bash
 git clone https://github.com/Taha-Shaikh7/Python-Projects.git
 ```
 
-**2. Navigate to the Project Folder**
+**2. Open the project folder**
 
 ```bash
 cd Python-Projects
 ```
 
-**3. Run a Python Project**
+**3. Run any Python file**
 
 ```bash
 python filename.py
 ```
 
-Replace `filename.py` with the actual Python file you want to execute.
+Replace `filename.py` with your actual project filename.
 
-**Note:** Python 3.x should be installed on your system.
+**Requirement:** Python 3.x
 
 ---
 
-## 🎯 LEARNING OBJECTIVES
+## 🎯 Learning Goals
 
-Through these projects, I aim to:
-
-- Strengthen my Python programming fundamentals.
+- Strengthen Python programming fundamentals.
 - Improve logical and analytical thinking.
-- Understand how real-world applications work.
-- Practice file handling and data management.
-- Develop problem-solving skills.
-- Build a strong foundation for AI and Machine Learning.
+- Build practical applications.
+- Understand file handling and data management.
+- Develop problem-solving abilities.
+- Prepare for Artificial Intelligence and Machine Learning.
 
----
+## 🔮 Future Plans
 
-## 🔮 FUTURE IMPROVEMENTS
-
-This repository will continue growing as I learn new Python concepts and technologies.
-
-- [ ] Add more advanced Python projects.
-- [ ] Build GUI-based applications using Tkinter.
-- [ ] Explore Object-Oriented Programming.
-- [ ] Integrate database management systems.
-- [ ] Develop web-based Python applications.
+- [ ] Add advanced Python projects.
+- [ ] Develop GUI applications using Tkinter.
+- [ ] Practice Object-Oriented Programming.
+- [ ] Integrate database systems.
+- [ ] Build web applications.
 - [ ] Explore AI and Machine Learning projects.
 
 ---
 
-## 👨‍💻 DEVELOPER
-
-\<div align="center">
+## 👨‍💻 Developer
 
 ### Muhammad Taha
 
 **AI Student | Python Developer | Future AI Engineer**
 
-Passionate about programming, Artificial Intelligence, Machine Learning, and building practical solutions through technology.
+Interested in Artificial Intelligence, Machine Learning, Python Development, and building practical technology solutions.
 
-\<br/>
+[![GitHub](https://img.shields.io/badge/GitHub-Taha--Shaikh7-181717?style=for-the-badge&logo=github)](https://github.com/Taha-Shaikh7)
 
-\<a href="[https://github.com/Taha-Shaikh7](https://github.com/Taha-Shaikh7)"> \<img src="[https://img.shields.io/badge/GitHub-Taha--Shaikh7-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-Taha--Shaikh7-181717?style=for-the-badge\&logo=github)"/> \</a>
+---
 
-\<br/>\<br/>
+### ⭐ Support
 
-**⭐ If you find this repository useful, don't forget to give it a star!**
+If you find this repository useful, don't forget to give it a ⭐!
 
-\<br/>
-
-\<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:6A11CB,50:8E44AD,100\:FF8C42&height=120&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0:6A11CB,50:8E44AD,100\:FF8C42\&height=120\&section=footer)" width="100%"/>
+![Footer](https://capsule-render.vercel.app/api?type=waving&color=0:6A11CB,50:8E44AD,100:FF8C42&height=120&section=footer)
 
 **BUILDING TODAY. INNOVATING TOMORROW. 🚀**
-
-\</div>
